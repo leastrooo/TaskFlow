@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>TaskFlow — Login</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .card {
+      background: #fff;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+      width: 360px;
+    }
+    h1 { font-size: 24px; margin-bottom: 24px; color: #1a1a2e; }
+    label { display: block; font-size: 14px; margin-bottom: 6px; color: #444; }
+    input {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #4361ee;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    button:hover { background: #3451d1; }
+    #mensagem {
+      margin-top: 16px;
+      font-size: 14px;
+      text-align: center;
+      min-height: 20px;
+    }
+    .erro { color: #e63946; }
+    .sucesso { color: #2a9d8f; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>TaskFlow</h1>
+    <label for="email">E-mail</label>
+    <input type="text" id="email" placeholder="seu@email.com" />
+
+    <label for="senha">Senha</label>
+    <input type="password" id="senha" placeholder="••••••••" />
+
+    <button id="btnEntrar" onclick="fazerLogin()">Entrar</button>
+
+    <p id="mensagem"></p>
+  </div>
+
+  <script>
+    const USUARIO_VALIDO = "usuario@email.com";
+    const SENHA_VALIDA   = "12345678";
+
+    function fazerLogin() {
+      const email = document.getElementById("email").value.trim();
+      const senha = document.getElementById("senha").value;
+      const msg   = document.getElementById("mensagem");
+      msg.className = "erro";
+
+      if (!email) {
+        msg.textContent = "Email obrigatorio";
+        return;
+      }
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(email)) {
+        msg.textContent = "Email invalido";
+        return;
+      }
+
+      if (!senha) {
+        msg.textContent = "Senha obrigatoria";
+        return;
+      }
+
+      if (email !== USUARIO_VALIDO || senha !== SENHA_VALIDA) {
+        msg.textContent = "Credenciais invalidas";
+        return;
+      }
+
+      msg.className = "sucesso";
+      msg.textContent = "Login realizado com sucesso";
+    }
+  </script>
+</body>
+</html>

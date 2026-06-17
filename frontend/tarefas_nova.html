@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>TaskFlow — Nova Tarefa</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .card {
+      background: #fff;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+      width: 420px;
+    }
+    h1 { font-size: 22px; margin-bottom: 24px; color: #1a1a2e; }
+    label { display: block; font-size: 14px; margin-bottom: 6px; color: #444; }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+      margin-bottom: 16px;
+      font-family: Arial, sans-serif;
+    }
+    textarea { resize: vertical; height: 80px; }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #4361ee;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    button:hover { background: #3451d1; }
+    #mensagem {
+      margin-top: 16px;
+      font-size: 14px;
+      text-align: center;
+      min-height: 20px;
+    }
+    .erro   { color: #e63946; }
+    .sucesso { color: #2a9d8f; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Nova Tarefa</h1>
+
+    <label for="titulo">Título</label>
+    <input type="text" id="titulo" placeholder="Título da tarefa" />
+
+    <label for="descricao">Descrição</label>
+    <textarea id="descricao" placeholder="Descrição opcional"></textarea>
+
+    <label for="prioridade">Prioridade</label>
+    <select id="prioridade">
+      <option value="">Selecione...</option>
+      <option value="Baixa">Baixa</option>
+      <option value="Media">Media</option>
+      <option value="Alta">Alta</option>
+    </select>
+
+    <button id="btnCriar" onclick="criarTarefa()">Criar Tarefa</button>
+
+    <p id="mensagem"></p>
+  </div>
+
+  <script>
+    function criarTarefa() {
+      const titulo     = document.getElementById("titulo").value.trim();
+      const prioridade = document.getElementById("prioridade").value;
+      const msg        = document.getElementById("mensagem");
+      msg.className    = "erro";
+
+      if (!titulo) {
+        msg.textContent = "Titulo obrigatorio";
+        return;
+      }
+
+      if (titulo.length > 100) {
+        msg.textContent = "Titulo muito longo";
+        return;
+      }
+
+      if (!prioridade) {
+        msg.textContent = "Prioridade obrigatoria";
+        return;
+      }
+
+      msg.className   = "sucesso";
+      msg.textContent = "Tarefa criada com sucesso";
+    }
+  </script>
+</body>
+</html>

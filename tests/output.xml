@@ -1,169 +1,169 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.2 (Python 3.14.6 on win32)" generated="2026-06-15T21:22:12.927548" rpa="false" schemaversion="5">
+<robot generator="Robot 7.4.2 (Python 3.14.6 on win32)" generated="2026-06-17T02:33:49.099004" rpa="false" schemaversion="5">
 <suite id="s1" name="Criar Tarefa" source="D:\trabalhos ucb\ADS\Teste de Software\tests\criar_tarefa.robot">
 <kw name="Open Browser" owner="SeleniumLibrary" type="SETUP">
-<msg time="2026-06-15T21:22:13.192536" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3000/tarefas_nova.html'.</msg>
+<msg time="2026-06-17T02:33:49.376664" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3000/tarefas_nova.html'.</msg>
 <arg>http://localhost:3000/tarefas_nova.html</arg>
 <arg>chrome</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-06-15T21:22:13.192283" elapsed="1.352991"/>
+<status status="PASS" start="2026-06-17T02:33:49.376408" elapsed="0.738544"/>
 </kw>
 <test id="s1-t1" name="CT01 - Deve criar tarefa com dados validos" line="11">
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:14.547600" level="INFO">Opening url 'http://localhost:3000/tarefas_nova.html'</msg>
+<msg time="2026-06-17T02:33:50.116454" level="INFO">Opening url 'http://localhost:3000/tarefas_nova.html'</msg>
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2026-06-15T21:22:14.547244" elapsed="0.026986"/>
+<status status="PASS" start="2026-06-17T02:33:50.115816" elapsed="0.027251"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:14.575342" level="INFO">Typing text 'Estudar Selenium' into text field 'id=titulo'.</msg>
+<msg time="2026-06-17T02:33:50.144082" level="INFO">Typing text 'Estudar Selenium' into text field 'id=titulo'.</msg>
 <arg>id=titulo</arg>
 <arg>Estudar Selenium</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-06-15T21:22:14.574700" elapsed="0.072911"/>
+<status status="PASS" start="2026-06-17T02:33:50.143471" elapsed="0.103505"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:14.648242" level="INFO">Typing text 'Revisar comandos' into text field 'id=descricao'.</msg>
+<msg time="2026-06-17T02:33:50.247928" level="INFO">Typing text 'Revisar comandos' into text field 'id=descricao'.</msg>
 <arg>id=descricao</arg>
 <arg>Revisar comandos</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-06-15T21:22:14.647932" elapsed="0.051092"/>
+<status status="PASS" start="2026-06-17T02:33:50.247546" elapsed="0.050081"/>
 </kw>
 <kw name="Select From List By Label" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:14.699748" level="INFO">Selecting options from selection list 'id=prioridade' by label Alta.</msg>
+<msg time="2026-06-17T02:33:50.298345" level="INFO">Selecting options from selection list 'id=prioridade' by label Alta.</msg>
 <arg>id=prioridade</arg>
 <arg>Alta</arg>
 <doc>Selects options from selection list ``locator`` by ``labels``.</doc>
-<status status="PASS" start="2026-06-15T21:22:14.699381" elapsed="0.085358"/>
+<status status="PASS" start="2026-06-17T02:33:50.298047" elapsed="0.064909"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:14.785652" level="INFO">Clicking button 'id=btnCriar'.</msg>
+<msg time="2026-06-17T02:33:50.363499" level="INFO">Clicking button 'id=btnCriar'.</msg>
 <arg>id=btnCriar</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-06-15T21:22:14.785125" elapsed="0.047234"/>
+<status status="PASS" start="2026-06-17T02:33:50.363240" elapsed="0.052558"/>
 </kw>
 <kw name="Element Text Should Be" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:14.832967" level="INFO">Verifying element 'id=mensagem' contains exact text 'Tarefa criada com sucesso'.</msg>
+<msg time="2026-06-17T02:33:50.416467" level="INFO">Verifying element 'id=mensagem' contains exact text 'Tarefa criada com sucesso'.</msg>
 <arg>id=mensagem</arg>
 <arg>Tarefa criada com sucesso</arg>
 <doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
-<status status="PASS" start="2026-06-15T21:22:14.832675" elapsed="0.015719"/>
+<status status="PASS" start="2026-06-17T02:33:50.416142" elapsed="0.016957"/>
 </kw>
-<status status="PASS" start="2026-06-15T21:22:14.545676" elapsed="0.303041"/>
+<status status="PASS" start="2026-06-17T02:33:50.115179" elapsed="0.318189"/>
 </test>
 <test id="s1-t2" name="CT02 - Deve validar titulo obrigatorio" line="19">
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:14.849800" level="INFO">Opening url 'http://localhost:3000/tarefas_nova.html'</msg>
+<msg time="2026-06-17T02:33:50.434362" level="INFO">Opening url 'http://localhost:3000/tarefas_nova.html'</msg>
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2026-06-15T21:22:14.849644" elapsed="0.021488"/>
+<status status="PASS" start="2026-06-17T02:33:50.434200" elapsed="0.025700"/>
 </kw>
 <kw name="Select From List By Label" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:14.871655" level="INFO">Selecting options from selection list 'id=prioridade' by label Alta.</msg>
+<msg time="2026-06-17T02:33:50.460527" level="INFO">Selecting options from selection list 'id=prioridade' by label Alta.</msg>
 <arg>id=prioridade</arg>
 <arg>Alta</arg>
 <doc>Selects options from selection list ``locator`` by ``labels``.</doc>
-<status status="PASS" start="2026-06-15T21:22:14.871403" elapsed="0.069452"/>
+<status status="PASS" start="2026-06-17T02:33:50.460226" elapsed="0.051698"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:14.941892" level="INFO">Clicking button 'id=btnCriar'.</msg>
+<msg time="2026-06-17T02:33:50.512654" level="INFO">Clicking button 'id=btnCriar'.</msg>
 <arg>id=btnCriar</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-06-15T21:22:14.941538" elapsed="0.042668"/>
+<status status="PASS" start="2026-06-17T02:33:50.512356" elapsed="0.040806"/>
 </kw>
 <kw name="Element Text Should Be" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:14.984941" level="INFO">Verifying element 'id=mensagem' contains exact text 'Titulo obrigatorio'.</msg>
+<msg time="2026-06-17T02:33:50.554137" level="INFO">Verifying element 'id=mensagem' contains exact text 'Titulo obrigatorio'.</msg>
 <arg>id=mensagem</arg>
 <arg>Titulo obrigatorio</arg>
 <doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
-<status status="PASS" start="2026-06-15T21:22:14.984580" elapsed="0.010282"/>
+<status status="PASS" start="2026-06-17T02:33:50.553805" elapsed="0.009625"/>
 </kw>
-<status status="PASS" start="2026-06-15T21:22:14.849221" elapsed="0.145959"/>
+<status status="PASS" start="2026-06-17T02:33:50.433830" elapsed="0.129912"/>
 </test>
 <test id="s1-t3" name="CT03 - Deve validar prioridade obrigatoria" line="25">
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:14.996049" level="INFO">Opening url 'http://localhost:3000/tarefas_nova.html'</msg>
+<msg time="2026-06-17T02:33:50.564638" level="INFO">Opening url 'http://localhost:3000/tarefas_nova.html'</msg>
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2026-06-15T21:22:14.995894" elapsed="0.023241"/>
+<status status="PASS" start="2026-06-17T02:33:50.564479" elapsed="0.023056"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:15.019781" level="INFO">Typing text 'Estudar Selenium' into text field 'id=titulo'.</msg>
+<msg time="2026-06-17T02:33:50.588152" level="INFO">Typing text 'Estudar Selenium' into text field 'id=titulo'.</msg>
 <arg>id=titulo</arg>
 <arg>Estudar Selenium</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-06-15T21:22:15.019454" elapsed="0.054499"/>
+<status status="PASS" start="2026-06-17T02:33:50.587872" elapsed="0.056375"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:15.074721" level="INFO">Typing text 'Revisar comandos' into text field 'id=descricao'.</msg>
+<msg time="2026-06-17T02:33:50.645143" level="INFO">Typing text 'Revisar comandos' into text field 'id=descricao'.</msg>
 <arg>id=descricao</arg>
 <arg>Revisar comandos</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-06-15T21:22:15.074340" elapsed="0.055213"/>
+<status status="PASS" start="2026-06-17T02:33:50.644668" elapsed="0.044640"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:15.130463" level="INFO">Clicking button 'id=btnCriar'.</msg>
+<msg time="2026-06-17T02:33:50.690006" level="INFO">Clicking button 'id=btnCriar'.</msg>
 <arg>id=btnCriar</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-06-15T21:22:15.130120" elapsed="0.045323"/>
+<status status="PASS" start="2026-06-17T02:33:50.689687" elapsed="0.040848"/>
 </kw>
 <kw name="Element Text Should Be" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:15.176055" level="INFO">Verifying element 'id=mensagem' contains exact text 'Prioridade obrigatoria'.</msg>
+<msg time="2026-06-17T02:33:50.731152" level="INFO">Verifying element 'id=mensagem' contains exact text 'Prioridade obrigatoria'.</msg>
 <arg>id=mensagem</arg>
 <arg>Prioridade obrigatoria</arg>
 <doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
-<status status="PASS" start="2026-06-15T21:22:15.175764" elapsed="0.010640"/>
+<status status="PASS" start="2026-06-17T02:33:50.730855" elapsed="0.009540"/>
 </kw>
-<status status="PASS" start="2026-06-15T21:22:14.995542" elapsed="0.191317"/>
+<status status="PASS" start="2026-06-17T02:33:50.564136" elapsed="0.176583"/>
 </test>
 <test id="s1-t4" name="CT04 - Deve validar titulo muito longo" line="32">
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:15.188107" level="INFO">Opening url 'http://localhost:3000/tarefas_nova.html'</msg>
+<msg time="2026-06-17T02:33:50.741691" level="INFO">Opening url 'http://localhost:3000/tarefas_nova.html'</msg>
 <arg>${URL}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2026-06-15T21:22:15.187930" elapsed="0.025826"/>
+<status status="PASS" start="2026-06-17T02:33:50.741504" elapsed="0.024848"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:15.214431" level="INFO">Typing text 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa' into text field 'id=titulo'.</msg>
+<msg time="2026-06-17T02:33:50.767340" level="INFO">Typing text 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa' into text field 'id=titulo'.</msg>
 <arg>id=titulo</arg>
 <arg>aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-06-15T21:22:15.214153" elapsed="0.099449"/>
+<status status="PASS" start="2026-06-17T02:33:50.766868" elapsed="0.083529"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:15.314343" level="INFO">Typing text 'Qualquer' into text field 'id=descricao'.</msg>
+<msg time="2026-06-17T02:33:50.851013" level="INFO">Typing text 'Qualquer' into text field 'id=descricao'.</msg>
 <arg>id=descricao</arg>
 <arg>Qualquer</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-06-15T21:22:15.313974" elapsed="0.073639"/>
+<status status="PASS" start="2026-06-17T02:33:50.850677" elapsed="0.058885"/>
 </kw>
 <kw name="Select From List By Label" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:15.389594" level="INFO">Selecting options from selection list 'id=prioridade' by label Media.</msg>
+<msg time="2026-06-17T02:33:50.910663" level="INFO">Selecting options from selection list 'id=prioridade' by label Media.</msg>
 <arg>id=prioridade</arg>
 <arg>Media</arg>
 <doc>Selects options from selection list ``locator`` by ``labels``.</doc>
-<status status="PASS" start="2026-06-15T21:22:15.389145" elapsed="0.067608"/>
+<status status="PASS" start="2026-06-17T02:33:50.910162" elapsed="0.051306"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:15.457308" level="INFO">Clicking button 'id=btnCriar'.</msg>
+<msg time="2026-06-17T02:33:50.962321" level="INFO">Clicking button 'id=btnCriar'.</msg>
 <arg>id=btnCriar</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-06-15T21:22:15.457051" elapsed="0.042846"/>
+<status status="PASS" start="2026-06-17T02:33:50.961850" elapsed="0.043352"/>
 </kw>
 <kw name="Element Text Should Be" owner="SeleniumLibrary">
-<msg time="2026-06-15T21:22:15.500489" level="INFO">Verifying element 'id=mensagem' contains exact text 'Titulo muito longo'.</msg>
+<msg time="2026-06-17T02:33:51.005878" level="INFO">Verifying element 'id=mensagem' contains exact text 'Titulo muito longo'.</msg>
 <arg>id=mensagem</arg>
 <arg>Titulo muito longo</arg>
 <doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
-<status status="PASS" start="2026-06-15T21:22:15.500222" elapsed="0.009737"/>
+<status status="PASS" start="2026-06-17T02:33:51.005528" elapsed="0.009491"/>
 </kw>
-<status status="PASS" start="2026-06-15T21:22:15.187471" elapsed="0.322758"/>
+<status status="PASS" start="2026-06-17T02:33:50.741094" elapsed="0.274186"/>
 </test>
 <kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-06-15T21:22:15.510838" elapsed="2.118790"/>
+<status status="PASS" start="2026-06-17T02:33:51.015992" elapsed="2.137651"/>
 </kw>
-<status status="PASS" start="2026-06-15T21:22:12.929350" elapsed="4.700371"/>
+<status status="PASS" start="2026-06-17T02:33:49.100740" elapsed="4.053002"/>
 </suite>
 <statistics>
 <total>
